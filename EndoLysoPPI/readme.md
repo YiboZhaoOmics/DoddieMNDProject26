@@ -77,3 +77,5 @@ To balance network coverage and interaction confidence, the Moderate filter was 
 | `R_retrieve_PPI` | R script for retrieve PPIs from HIPPIEv3.0, MIST_humanV6.0, PINOTv1.1. |
 | `R_merge_ELPPINv1.0.R` | R script for merge PPI lists from the 3 platforms. |
 | `R_manually_mapping_check_EndoLysoPPI_genelist_v1.3.R` | R script for the final QC to remove duplicates due to multi-matched IDs to generate Gene List v1.3 & PPINv1.1. |
+| `R_ELPPINv1.1_CSfilters.R` | R script for applying confidence-based filters on ELPPINv1.1 to generate ELPPINv1.2 (moderate filter mode). |
+
