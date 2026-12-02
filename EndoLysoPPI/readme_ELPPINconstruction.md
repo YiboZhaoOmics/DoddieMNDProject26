@@ -17,7 +17,7 @@ The resulting protein list is subsequently curated and used to construct an inte
 
 The construction of the endo-lysosomal protein interactome consists of four main steps:
 
-### 1. Protein List Retrieval (EndoLyso Gene List v1.0)
+### 2.1. Protein List Retrieval (EndoLyso Gene List v1.0)
 
 Genes/proteins associated with the endo-lysosomal system were retrieved from Gene Ontology (GO) annotations, covering both Cellular Component (CC) and Biological Process (BP).
 
@@ -30,19 +30,19 @@ Genes/proteins associated with the endo-lysosomal system were retrieved from Gen
 
 The CC- and BP-associated gene/protein lists were combined, resulting in **EndoLyso Gene List v1.0 (2482 entries)** after removing duplicates and protein complexes.
 
-### 2. Integration with Published Interactomes (EndoLyso Gene List v1.1)
+### 2.2. Integration with Published Interactomes (EndoLyso Gene List v1.1)
 
 The EndoLyso Gene List v1.0 was compared and integrated with the two previously published endo-lysosomal PPI protein lists.
 
 An additional 113 genes/proteins were identified, generating **EndoLyso Gene List v1.1 (2595 genes/proteins)**.
 
-### 3. Protein Quality Control Using UniProt (EndoLyso Gene List v1.2)
+### 2.3. Protein Quality Control Using UniProt (EndoLyso Gene List v1.2)
 
 The protein list was further curated using UniProt to retain only proteins with a **Reviewed** status, ensuring that the final list consists of proteins with manually reviewed UniProt entries.
 
 This generated **EndoLyso Gene List v1.2 (2428 entries)**, which was used as the input for PPI extraction.
 
-### 4. PPI Data Extraction and Network Construction (EndoLyso PPIN v1)
+### 2.4. PPI Data Extraction and Network Construction (EndoLyso Gene List v1.2 -> v1.3 | EndoLyso PPIN v1.0 -> v1.1)
 
 Protein–protein interactions among the curated protein list were retrieved from three major PPI repositories and platforms (num. of entries after QC):
 
@@ -51,8 +51,20 @@ Protein–protein interactions among the curated protein list were retrieved fro
 - **MISTv6.0**: 51924
 
 The retrieved interaction datasets were merged to construct the integrated **EndoLyso Protein–Protein Interaction Network (EndoLyso PPIN v1.0)** (N = 56473 entries).
+
 After remove duplicates (N = 82) due to multi-matched IDs, 56391 edges remained in the **EndoLyso PPIN v1.1**
+
 Out of these edges, 2308 nodes remained in the **EndoLyso Gene List v1.3**
+
+### 2.5 Network QC & Functional Annotation (EndoLysoPPIN v1.1 -> v1.2)
+Confidence scores from HIPPIEv3.0, MISTv6.0 and PINOTv1.1 were used to filter network edges according to 3 confidence levels:
+
+- Lenient (≥ 1 high-confidence score across the 3 databases) 2202 nodes & 23322 edges
+- Moderate (≥ 2 high-confidence scores across the 3 databases) 1918 nodes & 12042 edges
+- Stringent (High-confidence scores in all 3 databases) 1832 nodes & 8025 edges
+
+
+To balance network coverage and interaction confidence, the Moderate filter was applied to generate **EndoLysoPPIN v1.2**
 
 ## 3. File Dictionary
 
