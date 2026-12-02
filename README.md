@@ -9,8 +9,8 @@ This project is funded by the My Name'5 Doddie Foundation (Project ID: 2DNFA2\10
 
 ## Repository Structure
     DoddieMNDProject26/
-    ├── analysis/     
-    ├── results/       
+    ├── EndoLysoPPI/     
+    ├── GEO_iPSC/       
     └── README.md      
 See the README within each directory for further details.
 
